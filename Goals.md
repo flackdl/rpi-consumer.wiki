@@ -1,9 +1,8 @@
-Goals
----------
-- reverse ssh tunnel (autossh)
-- restart vpn container on crash
-- stack
+- reverse ssh tunnel (autossh) somewhere for access behind firewalls
+- automatically restart vpn service on crash
+- full stack
  - openvpn
  - transmission
  - sonarr
  - radarr
+- auto updating dynamic dns provider (afraid dns)
