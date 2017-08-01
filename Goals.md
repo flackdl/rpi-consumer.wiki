@@ -6,3 +6,4 @@
   - sonarr
   - radarr
 - auto updating dynamic dns provider (afraid dns)
+- increase performance by not using vpn encryption?
