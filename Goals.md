@@ -1,9 +1,12 @@
-- reverse ssh tunnel (autossh) somewhere for access behind firewalls
-- automatically restart vpn service on crash
-- full stack
+Goals
+=========
+- setup a reverse ssh tunnel (autossh) for maintenance access behind firewalls
+- automatically restart vpn service on crash (potentially already works)
+- use technologies:
   - openvpn
   - transmission
   - sonarr
   - radarr
 - auto updating dynamic dns provider (afraid dns)
-- increase performance by not using vpn encryption?
+- increase performance by not using vpn encryption
+- autostart all services on boot
