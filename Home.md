@@ -10,3 +10,7 @@ Goals
 - auto updating dynamic dns provider (afraid dns)
 - increase performance by not using vpn encryption
 - autostart all services on boot
+
+Todo
+===========
+Fix unlimited seeding
