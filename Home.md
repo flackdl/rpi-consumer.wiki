@@ -14,3 +14,4 @@ Goals
 Todo
 ===========
 Fix unlimited seeding
+install fail2ban
