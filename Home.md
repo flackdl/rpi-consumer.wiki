@@ -15,6 +15,9 @@ Todo
 ===========
 
 Fix unlimited seeding
+
 install fail2ban
 
 figure out better docker-compose arm - https://github.com/hypriot/arm-compose
+
+document adding ssh public key
